@@ -1,4 +1,4 @@
-ompact Controls Add-on v1.0.0 — Test report
+Compact Controls Add-on v1.0.0 — Test report
 Result: 59 of 59 checks passed. Node.js syntax validation also passed.
 Scope and limitations
 This report covers the new companion UI enhancement, not an audit of the
